@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>hello losers</title>
+
+<!-- safe web fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron&family=Comic+Neue&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:black;
+}
+
+h1 {
+  font-size: 4vw;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+<h1 id="text">hello losers</h1>
+
+<script>
+const text = document.getElementById("text");
+
+/* cursed font stack (mix of real web fonts + system chaos fonts) */
+const fonts = [
+  "'Press Start 2P', monospace",
+  "'Orbitron', sans-serif",
+  "'Comic Neue', cursive",
+  "'UnifrakturCook', cursive",
+
+  // system cursed fonts (these vary by device)
+  "Papyrus",
+  "Comic Sans MS",
+  "Impact",
+  "Courier New",
+  "Times New Roman",
+  "Arial Black",
+  "Chalkduster",
+  "Bradley Hand"
+];
+
+const colors = ["#ff004c","#00fff2","#ffe600","#b300ff","#00ff4c","#ffffff"];
+
+function rand(arr){ return arr[Math.floor(Math.random()*arr.length)] }
+
+text.style.fontFamily = rand(fonts);
+text.style.color = rand(colors);
+
+document.body.style.background =
+  `hsl(${Math.random()*360}, 80%, 5%)`;
+
+/* optional extra chaos: slight rotation */
+text.style.transform = `rotate(${(Math.random()-0.5)*6}deg)`;
+</script>
+
+</body>
+</html>
